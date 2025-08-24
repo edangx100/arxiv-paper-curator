@@ -50,3 +50,15 @@ test-cov: ## Run tests with coverage
 clean: ## Clean up everything
 	docker compose down -v
 	docker system prune -f
+
+
+# .PHONY: ollama-pull ollama-test
+
+# ollama-pull: ## Pull a model from Ollama
+# 	@curl -X POST http://localhost:11434/api/pull -d '{"name":"$(MODEL)"}'
+
+# ollama-test: ## Test model response from Ollama
+# 	@curl -X POST http://localhost:11434/api/generate -d '{"model":"$(MODEL)", "prompt":"Hello", "stream":false}'
+
+
+
